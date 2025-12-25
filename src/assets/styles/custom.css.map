@@ -1,0 +1,11 @@
+{
+    "version": 3,
+    "mappings": "ACAA,AAAA,EAAE,CAAC;EACD,KAAK,EAAE,OAAO;CACf;;ACFD,AAAA,QAAQ,CAAC;EACP,UAAU,EAAE,GAAG,CAAC,GAAG,CAAC,IAAI,CAAC,GAAG,CAAC,kBAAkB;CAChD",
+    "sources": [
+        "custom.scss",
+        "custom/_police.scss",
+        "custom/_shadow.scss"
+    ],
+    "names": [],
+    "file": "custom.css"
+}
